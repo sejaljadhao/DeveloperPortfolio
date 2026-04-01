@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neon Portfolio</title>
+
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top, #1a002b, #000);
+      color: white;
+      overflow-x: hidden;
+    }
+
+    header {
+      display:flex;
+      justify-content:space-between;
+      padding:20px 50px;
+    }
+
+    nav a {
+      margin-left:20px;
+      color:#aaa;
+      text-decoration:none;
+    }
+
+    nav a:hover { color:#fff; }
+
+    .hero {
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:80px 50px;
+      flex-wrap:wrap;
+    }
+
+    .hero h1 { font-size:50px; }
+
+    .hero span { color:#c84bff; }
+
+    .btn {
+      background: linear-gradient(45deg,#ff4fd8,#8f5bff);
+      border:none;
+      padding:12px 20px;
+      border-radius:30px;
+      color:white;
+      cursor:pointer;
+      box-shadow:0 0 15px rgba(200,75,255,0.6);
+    }
+
+    .profile {
+      width:250px;
+      height:250px;
+      border-radius:50%;
+      box-shadow:0 0 40px #c84bff;
+      animation: float 4s infinite ease-in-out;
+    }
+
+    @keyframes float {
+      0%,100%{ transform:translateY(0); }
+      50%{ transform:translateY(-15px); }
+    }
+
+    section { padding:80px 50px; text-align:center; }
+
+    .cards {
+      display:flex;
+      gap:20px;
+      flex-wrap:wrap;
+      justify-content:center;
+    }
+
+    .card {
+      width:280px;
+      padding:20px;
+      border-radius:20px;
+      background:rgba(255,255,255,0.05);
+      backdrop-filter:blur(10px);
+      border:1px solid rgba(255,255,255,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover {
+      transform:translateY(-10px);
+      box-shadow:0 0 25px #c84bff;
+    }
+
+    input, textarea {
+      width:100%;
+      padding:12px;
+      margin:10px 0;
+      border:none;
+      border-radius:10px;
+      background:rgba(255,255,255,0.05);
+      color:white;
+    }
+
+    footer {
+      text-align:center;
+      padding:20px;
+      color:#aaa;
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <h2>Meriem&lt;/&gt;</h2>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>Hi, I'm <span>Meriem</span></h1>
+    <p>Full stack developer</p>
+    <br>
+    <button class="btn">Download Resume</button>
+  </div>
+
+  <img src="https://via.placeholder.com/250" class="profile">
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>I build modern web and mobile applications with clean UI and strong performance.</p>
+</section>
+
+<section id="projects">
+  <h2>My Projects</h2>
+  <div class="cards">
+    <div class="card">Project 1</div>
+    <div class="card">Project 2</div>
+    <div class="card">Project 3</div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div style="max-width:400px;margin:auto">
+    <input placeholder="Name">
+    <input placeholder="Email">
+    <textarea rows="4" placeholder="Message"></textarea>
+    <button class="btn">Send Message</button>
+  </div>
+</section>
+
+<footer>
+  © 2026 Meriem
+</footer>
+
+<script>
+  // simple scroll animation
+  document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      document.querySelector(link.getAttribute('href'))?.scrollIntoView({ behavior:'smooth' });
+    });
+  });
+</script>
+
+</body>
+</html>
