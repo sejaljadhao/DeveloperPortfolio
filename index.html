@@ -109,7 +109,7 @@
 <body>
 
 <header>
-  <h2>Meriem&lt;/&gt;</h2>
+  <h2>Sejal&lt;/&gt;</h2>
   <nav>
     <a href="#">Home</a>
     <a href="#about">About</a>
@@ -120,7 +120,7 @@
 
 <section class="hero">
   <div>
-    <h1>Hi, I'm <span>Meriem</span></h1>
+    <h1>Hi, I'm <span>Sejal</span></h1>
     <p>Full stack developer</p>
     <br>
     <button class="btn">Download Resume</button>
@@ -145,13 +145,39 @@
 
 <section id="contact">
   <h2>Contact</h2>
-  <div style="max-width:400px;margin:auto">
-    <input placeholder="Name">
-    <input placeholder="Email">
-    <textarea rows="4" placeholder="Message"></textarea>
-    <button class="btn">Send Message</button>
-  </div>
+
+  <form action="https://formspree.io/f/xlgoldeo" method="POST" style="max-width:400px;margin:auto">
+
+    <input 
+      type="text" 
+      name="name" 
+      placeholder="Name" 
+      required
+    >
+
+    <input 
+      type="email" 
+      name="email" 
+      placeholder="Email" 
+      required
+    >
+
+    <textarea 
+      name="message" 
+      rows="4" 
+      placeholder="Message" 
+      required
+    ></textarea>
+
+    <!-- Extra features -->
+    <input type="hidden" name="_subject" value="New Portfolio Message">
+    <input type="text" name="_gotcha" style="display:none">
+
+    <button class="btn" type="submit">Send Message</button>
+
+  </form>
 </section>
+
 
 <footer>
   © 2026 Meriem
